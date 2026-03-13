@@ -1,0 +1,75 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: 'Inter', 'Rubik', sans-serif;
+  }
+
+  html[dir="rtl"] {
+    font-family: 'Rubik', 'Inter', sans-serif;
+  }
+
+  body {
+    @apply bg-dashboard-bg text-dashboard-text antialiased;
+  }
+}
+
+@layer components {
+  .card {
+    @apply bg-dashboard-card rounded-xl shadow-sm border border-dashboard-border p-6;
+  }
+
+  .btn-primary {
+    @apply bg-primary-600 text-white px-4 py-2 rounded-lg font-medium 
+           hover:bg-primary-700 transition-colors duration-200
+           focus:outline-none focus:ring-2 focus:ring-primary-500 focus:ring-offset-2;
+  }
+
+  .btn-secondary {
+    @apply bg-white text-dashboard-text px-4 py-2 rounded-lg font-medium 
+           border border-dashboard-border hover:bg-gray-50 transition-colors duration-200
+           focus:outline-none focus:ring-2 focus:ring-primary-500 focus:ring-offset-2;
+  }
+
+  .input {
+    @apply w-full px-4 py-2 rounded-lg border border-dashboard-border 
+           focus:outline-none focus:ring-2 focus:ring-primary-500 focus:border-primary-500
+           transition-colors duration-200;
+  }
+
+  .kpi-card {
+    @apply card flex flex-col;
+  }
+
+  .kpi-value {
+    @apply text-3xl font-bold text-dashboard-text;
+  }
+
+  .kpi-label {
+    @apply text-sm text-dashboard-muted mt-1;
+  }
+
+  .kpi-trend {
+    @apply text-sm font-medium mt-2 flex items-center gap-1;
+  }
+
+  .kpi-trend-up {
+    @apply text-green-600;
+  }
+
+  .kpi-trend-down {
+    @apply text-red-600;
+  }
+}
+
+@layer utilities {
+  .rtl {
+    direction: rtl;
+  }
+
+  .ltr {
+    direction: ltr;
+  }
+}

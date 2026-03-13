@@ -1,0 +1,337 @@
+{
+  "overview": {
+    "totalSkills": 85,
+    "updatedAt": "2026-03-13T10:00:00Z"
+  },
+  "categories": [
+    {
+      "category": "frontend",
+      "categoryName": "Frontend",
+      "categoryNameHe": "פרונטאנד",
+      "totalDemand": 4500
+    },
+    {
+      "category": "backend",
+      "categoryName": "Backend",
+      "categoryNameHe": "בקאנד",
+      "totalDemand": 5200
+    },
+    {
+      "category": "devops",
+      "categoryName": "DevOps",
+      "categoryNameHe": "DevOps",
+      "totalDemand": 3800
+    },
+    {
+      "category": "data",
+      "categoryName": "Data & AI",
+      "categoryNameHe": "נתונים ובינה מלאכותית",
+      "totalDemand": 4100
+    },
+    {
+      "category": "mobile",
+      "categoryName": "Mobile",
+      "categoryNameHe": "מובייל",
+      "totalDemand": 2200
+    },
+    {
+      "category": "security",
+      "categoryName": "Security",
+      "categoryNameHe": "אבטחה",
+      "totalDemand": 1800
+    },
+    {
+      "category": "cloud",
+      "categoryName": "Cloud",
+      "categoryNameHe": "ענן",
+      "totalDemand": 3500
+    }
+  ],
+  "skills": [
+    {
+      "id": "skill-001",
+      "name": "React",
+      "nameHe": "React",
+      "category": "frontend",
+      "demand": 2800,
+      "demandChange": 15.2,
+      "supply": 2200,
+      "supplyChange": 8.5,
+      "trend": "up",
+      "trendData": [
+        { "date": "2025-09", "value": 2100 },
+        { "date": "2025-10", "value": 2250 },
+        { "date": "2025-11", "value": 2400 },
+        { "date": "2025-12", "value": 2550 },
+        { "date": "2026-01", "value": 2650 },
+        { "date": "2026-02", "value": 2800 }
+      ]
+    },
+    {
+      "id": "skill-002",
+      "name": "TypeScript",
+      "nameHe": "TypeScript",
+      "category": "frontend",
+      "demand": 3200,
+      "demandChange": 28.5,
+      "supply": 2100,
+      "supplyChange": 12.3,
+      "trend": "up",
+      "trendData": [
+        { "date": "2025-09", "value": 2200 },
+        { "date": "2025-10", "value": 2450 },
+        { "date": "2025-11", "value": 2700 },
+        { "date": "2025-12", "value": 2900 },
+        { "date": "2026-01", "value": 3050 },
+        { "date": "2026-02", "value": 3200 }
+      ]
+    },
+    {
+      "id": "skill-003",
+      "name": "Vue.js",
+      "nameHe": "Vue.js",
+      "category": "frontend",
+      "demand": 1200,
+      "demandChange": 8.3,
+      "supply": 950,
+      "supplyChange": 5.2,
+      "trend": "stable",
+      "trendData": [
+        { "date": "2025-09", "value": 1050 },
+        { "date": "2025-10", "value": 1080 },
+        { "date": "2025-11", "value": 1120 },
+        { "date": "2025-12", "value": 1150 },
+        { "date": "2026-01", "value": 1180 },
+        { "date": "2026-02", "value": 1200 }
+      ]
+    },
+    {
+      "id": "skill-004",
+      "name": "Node.js",
+      "nameHe": "Node.js",
+      "category": "backend",
+      "demand": 2600,
+      "demandChange": 12.8,
+      "supply": 2300,
+      "supplyChange": 9.1,
+      "trend": "up",
+      "trendData": [
+        { "date": "2025-09", "value": 2100 },
+        { "date": "2025-10", "value": 2200 },
+        { "date": "2025-11", "value": 2350 },
+        { "date": "2025-12", "value": 2450 },
+        { "date": "2026-01", "value": 2520 },
+        { "date": "2026-02", "value": 2600 }
+      ]
+    },
+    {
+      "id": "skill-005",
+      "name": "Python",
+      "nameHe": "Python",
+      "category": "backend",
+      "demand": 3500,
+      "demandChange": 22.4,
+      "supply": 2800,
+      "supplyChange": 15.6,
+      "trend": "up",
+      "trendData": [
+        { "date": "2025-09", "value": 2600 },
+        { "date": "2025-10", "value": 2850 },
+        { "date": "2025-11", "value": 3050 },
+        { "date": "2025-12", "value": 3200 },
+        { "date": "2026-01", "value": 3350 },
+        { "date": "2026-02", "value": 3500 }
+      ]
+    },
+    {
+      "id": "skill-006",
+      "name": "Java",
+      "nameHe": "Java",
+      "category": "backend",
+      "demand": 2100,
+      "demandChange": -3.2,
+      "supply": 2500,
+      "supplyChange": 1.8,
+      "trend": "down",
+      "trendData": [
+        { "date": "2025-09", "value": 2250 },
+        { "date": "2025-10", "value": 2200 },
+        { "date": "2025-11", "value": 2180 },
+        { "date": "2025-12", "value": 2150 },
+        { "date": "2026-01", "value": 2120 },
+        { "date": "2026-02", "value": 2100 }
+      ]
+    },
+    {
+      "id": "skill-007",
+      "name": "Kubernetes",
+      "nameHe": "Kubernetes",
+      "category": "devops",
+      "demand": 2200,
+      "demandChange": 35.8,
+      "supply": 1200,
+      "supplyChange": 18.2,
+      "trend": "up",
+      "trendData": [
+        { "date": "2025-09", "value": 1450 },
+        { "date": "2025-10", "value": 1650 },
+        { "date": "2025-11", "value": 1850 },
+        { "date": "2025-12", "value": 1980 },
+        { "date": "2026-01", "value": 2100 },
+        { "date": "2026-02", "value": 2200 }
+      ]
+    },
+    {
+      "id": "skill-008",
+      "name": "Docker",
+      "nameHe": "Docker",
+      "category": "devops",
+      "demand": 2800,
+      "demandChange": 18.5,
+      "supply": 2400,
+      "supplyChange": 14.2,
+      "trend": "up",
+      "trendData": [
+        { "date": "2025-09", "value": 2150 },
+        { "date": "2025-10", "value": 2300 },
+        { "date": "2025-11", "value": 2450 },
+        { "date": "2025-12", "value": 2580 },
+        { "date": "2026-01", "value": 2700 },
+        { "date": "2026-02", "value": 2800 }
+      ]
+    },
+    {
+      "id": "skill-009",
+      "name": "Terraform",
+      "nameHe": "Terraform",
+      "category": "devops",
+      "demand": 1600,
+      "demandChange": 42.1,
+      "supply": 850,
+      "supplyChange": 22.5,
+      "trend": "up",
+      "trendData": [
+        { "date": "2025-09", "value": 980 },
+        { "date": "2025-10", "value": 1120 },
+        { "date": "2025-11", "value": 1280 },
+        { "date": "2025-12", "value": 1400 },
+        { "date": "2026-01", "value": 1520 },
+        { "date": "2026-02", "value": 1600 }
+      ]
+    },
+    {
+      "id": "skill-010",
+      "name": "Machine Learning",
+      "nameHe": "למידת מכונה",
+      "category": "data",
+      "demand": 1800,
+      "demandChange": 48.2,
+      "supply": 900,
+      "supplyChange": 25.3,
+      "trend": "up",
+      "trendData": [
+        { "date": "2025-09", "value": 1050 },
+        { "date": "2025-10", "value": 1250 },
+        { "date": "2025-11", "value": 1420 },
+        { "date": "2025-12", "value": 1580 },
+        { "date": "2026-01", "value": 1700 },
+        { "date": "2026-02", "value": 1800 }
+      ]
+    },
+    {
+      "id": "skill-011",
+      "name": "SQL",
+      "nameHe": "SQL",
+      "category": "data",
+      "demand": 3800,
+      "demandChange": 5.2,
+      "supply": 4200,
+      "supplyChange": 3.8,
+      "trend": "stable",
+      "trendData": [
+        { "date": "2025-09", "value": 3550 },
+        { "date": "2025-10", "value": 3600 },
+        { "date": "2025-11", "value": 3680 },
+        { "date": "2025-12", "value": 3720 },
+        { "date": "2026-01", "value": 3760 },
+        { "date": "2026-02", "value": 3800 }
+      ]
+    },
+    {
+      "id": "skill-012",
+      "name": "AWS",
+      "nameHe": "AWS",
+      "category": "cloud",
+      "demand": 3200,
+      "demandChange": 25.8,
+      "supply": 2100,
+      "supplyChange": 15.4,
+      "trend": "up",
+      "trendData": [
+        { "date": "2025-09", "value": 2300 },
+        { "date": "2025-10", "value": 2520 },
+        { "date": "2025-11", "value": 2750 },
+        { "date": "2025-12", "value": 2920 },
+        { "date": "2026-01", "value": 3080 },
+        { "date": "2026-02", "value": 3200 }
+      ]
+    },
+    {
+      "id": "skill-013",
+      "name": "Swift",
+      "nameHe": "Swift",
+      "category": "mobile",
+      "demand": 1100,
+      "demandChange": 8.5,
+      "supply": 920,
+      "supplyChange": 6.2,
+      "trend": "stable",
+      "trendData": [
+        { "date": "2025-09", "value": 980 },
+        { "date": "2025-10", "value": 1010 },
+        { "date": "2025-11", "value": 1040 },
+        { "date": "2025-12", "value": 1060 },
+        { "date": "2026-01", "value": 1080 },
+        { "date": "2026-02", "value": 1100 }
+      ]
+    },
+    {
+      "id": "skill-014",
+      "name": "React Native",
+      "nameHe": "React Native",
+      "category": "mobile",
+      "demand": 1400,
+      "demandChange": 18.2,
+      "supply": 1050,
+      "supplyChange": 12.8,
+      "trend": "up",
+      "trendData": [
+        { "date": "2025-09", "value": 1080 },
+        { "date": "2025-10", "value": 1150 },
+        { "date": "2025-11", "value": 1230 },
+        { "date": "2025-12", "value": 1300 },
+        { "date": "2026-01", "value": 1350 },
+        { "date": "2026-02", "value": 1400 }
+      ]
+    },
+    {
+      "id": "skill-015",
+      "name": "Penetration Testing",
+      "nameHe": "בדיקות חדירה",
+      "category": "security",
+      "demand": 950,
+      "demandChange": 32.5,
+      "supply": 480,
+      "supplyChange": 15.8,
+      "trend": "up",
+      "trendData": [
+        { "date": "2025-09", "value": 620 },
+        { "date": "2025-10", "value": 720 },
+        { "date": "2025-11", "value": 800 },
+        { "date": "2025-12", "value": 870 },
+        { "date": "2026-01", "value": 920 },
+        { "date": "2026-02", "value": 950 }
+      ]
+    }
+  ]
+}

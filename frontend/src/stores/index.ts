@@ -1,0 +1,6 @@
+export { useIndicatorsStore } from './indicators.store'
+export { useRegionsStore } from './regions.store'
+export { useIndustriesStore } from './industries.store'
+export { useJobsStore } from './jobs.store'
+export { useSkillsStore } from './skills.store'
+export { useUiStore } from './ui.store'

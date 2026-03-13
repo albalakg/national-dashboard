@@ -1,0 +1,64 @@
+---
+description: PostgreSQL/TimescaleDB database schema patterns
+globs: "**/*.prisma,**/migrations/**"
+alwaysApply: false
+---
+
+# Database Schema
+
+## Dimensional Model
+
+**Dimension Tables:**
+
+- `dim_regions` - Districts, cities, coordinates
+- `dim_industries` - NACE industry codes
+- `dim_occupations` - ISCO occupation codes
+- `dim_skills` - Skills taxonomy
+
+**Fact Tables (TimescaleDB hypertables):**
+
+- `fact_unemployment` - Unemployment rates time-series
+- `fact_job_postings` - Job postings from Adzuna
+- `fact_labor_participation` - Labor force data
+- `fact_wages` - Wage statistics
+- `fact_google_trends` - Search trend data
+- `fact_business_openings` - Business registrations
+
+## TimescaleDB
+
+Fact tables should be converted to hypertables for efficient time-series queries:
+
+```sql
+SELECT create_hypertable('fact_unemployment', 'date');
+```
+
+## Prisma Schema Pattern
+
+```prisma
+model FactUnemployment {
+  id        Int      @id @default(autoincrement())
+  date      DateTime @db.Date
+  regionId  Int      @map("region_id")
+  rate      Decimal  @db.Decimal(5, 2)
+  
+  region    DimRegion @relation(fields: [regionId], references: [id])
+  
+  @@index([date])
+  @@index([regionId])
+  @@map("fact_unemployment")
+}
+```
+
+## Query Patterns
+
+Always filter by date range and use indexes:
+
+```typescript
+const data = await prisma.factUnemployment.findMany({
+  where: {
+    date: { gte: startDate, lte: endDate },
+    regionId: regionId
+  },
+  orderBy: { date: 'asc' }
+});
+```

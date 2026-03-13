@@ -1,0 +1,51 @@
+---
+description: Israeli Employment Dashboard project overview and architecture context
+alwaysApply: true
+---
+
+# Employment Dashboard Project Overview
+
+This is the **Israeli National Employment Dashboard** - a data-driven platform for labor market analytics.
+
+## Architecture
+
+- **Backend**: Node.js 20 + Express + TypeScript, Prisma ORM, Zod validation
+- **Frontend**: Vue 3.4+ with Composition API, Vite, Pinia, TailwindCSS
+- **Database**: PostgreSQL with TimescaleDB for time-series data
+- **Cache**: Redis for API response caching
+- **ML Service**: Python FastAPI microservice with Prophet forecasting
+- **Real-time**: Socket.io for alerts
+
+## Project Structure
+
+```
+dashboard/
+├── backend/           # Node.js Express API
+│   ├── src/api/       # Routes, middleware
+│   ├── src/services/  # Business logic
+│   ├── src/etl/       # Data ingestion (CBS, Adzuna, data.gov.il)
+│   └── src/db/        # Prisma schema, repositories
+├── frontend/          # Vue 3 SPA
+│   ├── src/components/pentagon/  # Pentagon navigation
+│   ├── src/views/     # Dashboard, Regional, Forecast views
+│   ├── src/stores/    # Pinia stores
+│   └── src/i18n/      # Hebrew/English translations
+├── ml-service/        # Python forecasting microservice
+└── docker-compose.yml
+```
+
+## Data Sources
+
+- **CBS (למ"ס)**: Unemployment, wages, labor participation
+- **data.gov.il**: Business registrations, local authority data
+- **Adzuna**: Job postings (hourly/daily)
+- **Google Trends**: Employment-related search trends
+
+## Key Features
+
+1. Pentagon-style navigation with 5 segments
+2. Real-time KPI dashboards
+3. Regional heat maps (Leaflet)
+4. ML-powered unemployment forecasting
+5. AI chat for natural language queries
+6. Full Hebrew RTL support

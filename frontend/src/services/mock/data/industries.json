@@ -1,0 +1,113 @@
+{
+  "industries": [
+    {
+      "id": "tech",
+      "nameHe": "היי-טק ותוכנה",
+      "nameEn": "High-Tech & Software",
+      "naceCode": "J62"
+    },
+    {
+      "id": "finance",
+      "nameHe": "שירותים פיננסיים",
+      "nameEn": "Financial Services",
+      "naceCode": "K64"
+    },
+    {
+      "id": "healthcare",
+      "nameHe": "בריאות ורפואה",
+      "nameEn": "Healthcare & Medical",
+      "naceCode": "Q86"
+    },
+    {
+      "id": "education",
+      "nameHe": "חינוך",
+      "nameEn": "Education",
+      "naceCode": "P85"
+    },
+    {
+      "id": "retail",
+      "nameHe": "מסחר קמעונאי",
+      "nameEn": "Retail Trade",
+      "naceCode": "G47"
+    },
+    {
+      "id": "construction",
+      "nameHe": "בניה ונדל\"ן",
+      "nameEn": "Construction & Real Estate",
+      "naceCode": "F41"
+    },
+    {
+      "id": "manufacturing",
+      "nameHe": "תעשייה",
+      "nameEn": "Manufacturing",
+      "naceCode": "C10"
+    },
+    {
+      "id": "hospitality",
+      "nameHe": "מלונאות ותיירות",
+      "nameEn": "Hospitality & Tourism",
+      "naceCode": "I55"
+    },
+    {
+      "id": "transport",
+      "nameHe": "תחבורה ולוגיסטיקה",
+      "nameEn": "Transport & Logistics",
+      "naceCode": "H49"
+    },
+    {
+      "id": "public-admin",
+      "nameHe": "מינהל ציבורי",
+      "nameEn": "Public Administration",
+      "naceCode": "O84"
+    },
+    {
+      "id": "agriculture",
+      "nameHe": "חקלאות",
+      "nameEn": "Agriculture",
+      "naceCode": "A01"
+    },
+    {
+      "id": "professional",
+      "nameHe": "שירותים מקצועיים",
+      "nameEn": "Professional Services",
+      "naceCode": "M69"
+    },
+    {
+      "id": "media",
+      "nameHe": "תקשורת ומדיה",
+      "nameEn": "Media & Communications",
+      "naceCode": "J60"
+    },
+    {
+      "id": "energy",
+      "nameHe": "אנרגיה ותשתיות",
+      "nameEn": "Energy & Utilities",
+      "naceCode": "D35"
+    },
+    {
+      "id": "other",
+      "nameHe": "אחר",
+      "nameEn": "Other",
+      "naceCode": "S96"
+    }
+  ],
+  "stats": [
+    { "industryId": "tech", "employees": 395000, "share": 10.2, "growth": 5.8, "avgWage": 28500, "jobPostings": 32400 },
+    { "industryId": "finance", "employees": 142000, "share": 3.7, "growth": 2.1, "avgWage": 24200, "jobPostings": 8900 },
+    { "industryId": "healthcare", "employees": 385000, "share": 9.9, "growth": 3.4, "avgWage": 15800, "jobPostings": 18200 },
+    { "industryId": "education", "employees": 520000, "share": 13.4, "growth": 1.8, "avgWage": 11200, "jobPostings": 12500 },
+    { "industryId": "retail", "employees": 410000, "share": 10.6, "growth": 1.2, "avgWage": 8900, "jobPostings": 15800 },
+    { "industryId": "construction", "employees": 285000, "share": 7.4, "growth": 2.9, "avgWage": 12400, "jobPostings": 11200 },
+    { "industryId": "manufacturing", "employees": 320000, "share": 8.3, "growth": 0.8, "avgWage": 14500, "jobPostings": 9800 },
+    { "industryId": "hospitality", "employees": 195000, "share": 5.0, "growth": 4.2, "avgWage": 7800, "jobPostings": 14200 },
+    { "industryId": "transport", "employees": 165000, "share": 4.3, "growth": 2.4, "avgWage": 11800, "jobPostings": 7500 },
+    { "industryId": "public-admin", "employees": 245000, "share": 6.3, "growth": 1.1, "avgWage": 16200, "jobPostings": 4200 },
+    { "industryId": "agriculture", "employees": 48000, "share": 1.2, "growth": -0.5, "avgWage": 8200, "jobPostings": 1800 },
+    { "industryId": "professional", "employees": 215000, "share": 5.5, "growth": 3.8, "avgWage": 18500, "jobPostings": 9600 },
+    { "industryId": "media", "employees": 65000, "share": 1.7, "growth": 1.5, "avgWage": 16800, "jobPostings": 2800 },
+    { "industryId": "energy", "employees": 42000, "share": 1.1, "growth": 2.2, "avgWage": 22500, "jobPostings": 1400 },
+    { "industryId": "other", "employees": 440000, "share": 11.4, "growth": 1.0, "avgWage": 10500, "jobPostings": 8200 }
+  ],
+  "totalEmployees": 3872000,
+  "lastUpdated": "2026-03-01"
+}

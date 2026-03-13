@@ -1,0 +1,84 @@
+---
+description: Vue 3 frontend patterns with Pinia, i18n, and RTL support
+globs: "frontend/**/*.{vue,ts}"
+alwaysApply: false
+---
+
+# Frontend Patterns
+
+## Vue 3 Composition API
+
+Always use `<script setup>` with TypeScript:
+
+```vue
+<script setup lang="ts">
+import { ref, computed } from 'vue';
+import { useIndicatorsStore } from '@/stores/indicators.store';
+
+const store = useIndicatorsStore();
+const loading = computed(() => store.loading);
+</script>
+```
+
+## Pinia Stores
+
+Use composition style for stores:
+
+```typescript
+// stores/indicators.store.ts
+export const useIndicatorsStore = defineStore('indicators', () => {
+  const unemployment = ref<UnemploymentData[]>([]);
+  const loading = ref(false);
+  
+  async function fetchUnemployment(params: DateRange) {
+    loading.value = true;
+    try {
+      unemployment.value = await api.getUnemployment(params);
+    } finally {
+      loading.value = false;
+    }
+  }
+  
+  return { unemployment, loading, fetchUnemployment };
+});
+```
+
+## i18n Usage
+
+Use `vue-i18n` with `$t()` in templates:
+
+```vue
+<template>
+  <h1>{{ $t('dashboard.title') }}</h1>
+</template>
+```
+
+Translations in `src/i18n/locales/he.json` and `en.json`.
+
+## RTL Support
+
+- Use TailwindCSS RTL plugin classes: `rtl:mr-4 ltr:ml-4`
+- Use logical properties: `ps-4` (padding-start) instead of `pl-4`
+- Test all layouts in Hebrew mode
+
+## Component Organization
+
+```
+components/
+├── pentagon/       # Pentagon navigation
+├── charts/         # ECharts/Plotly wrappers
+├── maps/           # Vue Leaflet components
+├── chat/           # AI chat interface
+└── common/         # Buttons, inputs, cards
+```
+
+## API Client
+
+Typed API calls in `services/api.client.ts`:
+
+```typescript
+export const api = {
+  getUnemployment: (params: DateRange) => 
+    http.get<UnemploymentData[]>('/indicators/unemployment', { params })
+};
+```

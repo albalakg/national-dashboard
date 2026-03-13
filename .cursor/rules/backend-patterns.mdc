@@ -1,0 +1,81 @@
+---
+description: Backend coding patterns for Node.js/Express/TypeScript API
+globs: "backend/**/*.ts"
+alwaysApply: false
+---
+
+# Backend Patterns
+
+## Route Structure
+
+```typescript
+// routes/indicators.routes.ts
+router.get('/unemployment', 
+  validate(getUnemploymentSchema),
+  asyncHandler(indicatorsController.getUnemployment)
+);
+```
+
+## Zod Validation
+
+Always validate request input with Zod schemas:
+
+```typescript
+import { z } from 'zod';
+
+export const getUnemploymentSchema = z.object({
+  query: z.object({
+    startDate: z.string().datetime(),
+    endDate: z.string().datetime(),
+    regionId: z.string().optional()
+  })
+});
+```
+
+## Service Layer
+
+Keep business logic in services, not routes:
+
+```typescript
+// services/indicators.service.ts
+export class IndicatorsService {
+  async getUnemployment(params: DateRange): Promise<UnemploymentData[]> {
+    // Check cache first
+    // Query database
+    // Transform and return
+  }
+}
+```
+
+## ETL Connectors
+
+ETL connectors live in `src/etl/connectors/`:
+
+- `cbs.connector.ts` - CBS API (unemployment, wages)
+- `datagov.connector.ts` - data.gov.il CKAN API
+- `adzuna.connector.ts` - Job postings
+- `trends.connector.ts` - Google Trends
+
+Use `node-cron` for scheduling in `src/etl/scheduler.ts`.
+
+## ML Service Integration
+
+Call Python ML service via HTTP:
+
+```typescript
+// services/ml-client.service.ts
+async getForecast(indicator: string, horizon: number) {
+  const response = await axios.post(`${ML_SERVICE_URL}/forecast`, {
+    indicator, horizon
+  });
+  return response.data;
+}
+```
+
+## Error Handling
+
+Use typed errors and async handler wrapper:
+
+```typescript
+throw new AppError('Data not found', 404);
+```

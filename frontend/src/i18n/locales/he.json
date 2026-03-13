@@ -1,0 +1,97 @@
+{
+  "app": {
+    "title": "לוח בקרה תעסוקתי",
+    "subtitle": "נתוני שוק העבודה הישראלי"
+  },
+  "nav": {
+    "dashboard": "לוח בקרה",
+    "regional": "תצוגה אזורית",
+    "industry": "ענפי תעסוקה",
+    "jobs": "משרות",
+    "skills": "מיומנויות",
+    "forecasts": "תחזיות",
+    "chat": "צ'אט AI"
+  },
+  "dashboard": {
+    "title": "סקירה לאומית",
+    "unemployment": "שיעור אבטלה",
+    "jobPostings": "משרות פתוחות",
+    "participation": "שיעור השתתפות",
+    "avgWage": "שכר ממוצע",
+    "trend": "מגמה",
+    "last12Months": "12 חודשים אחרונים",
+    "unemploymentTrend": "מגמת אבטלה"
+  },
+  "regional": {
+    "title": "תצוגה אזורית",
+    "selectRegion": "בחר אזור",
+    "allRegions": "כל האזורים",
+    "region": "אזור",
+    "unemployment": "אבטלה",
+    "jobs": "משרות",
+    "population": "אוכלוסייה",
+    "comparison": "השוואה בין אזורים"
+  },
+  "industry": {
+    "title": "ענפי תעסוקה",
+    "search": "חיפוש ענף...",
+    "industry": "ענף",
+    "employees": "מועסקים",
+    "share": "אחוז",
+    "growth": "צמיחה",
+    "breakdown": "התפלגות לפי ענף"
+  },
+  "jobs": {
+    "title": "משרות פתוחות",
+    "hotJobs": "משרות חמות",
+    "filters": "סינון",
+    "search": "חיפוש",
+    "searchPlaceholder": "חיפוש משרות, חברות, מיומנויות...",
+    "workType": "סוג עבודה",
+    "allTypes": "כל הסוגים",
+    "allIndustries": "כל הענפים",
+    "remote": "מרחוק",
+    "hybrid": "היברידי",
+    "onsite": "באתר",
+    "salary": "שכר",
+    "posted": "פורסם",
+    "viewJob": "צפה במשרה",
+    "positions": "משרות",
+    "availableJobs": "משרות זמינות",
+    "noJobs": "לא נמצאו משרות התואמות את הקריטריונים",
+    "today": "היום",
+    "yesterday": "אתמול",
+    "daysAgo": "ימים",
+    "previous": "הקודם",
+    "next": "הבא",
+    "clear": "נקה"
+  },
+  "skills": {
+    "title": "לוח מיומנויות",
+    "demand": "ביקוש",
+    "supply": "היצע",
+    "trend": "מגמה",
+    "gap": "פער",
+    "supplyVsDemand": "פער היצע מול ביקוש",
+    "demandByCategory": "ביקוש לפי קטגוריה",
+    "topGrowing": "מיומנויות בצמיחה",
+    "trackedSkills": "מיומנויות במעקב",
+    "topCategory": "קטגוריה מובילה",
+    "fastestGrowing": "צמיחה מהירה",
+    "largestGap": "הפער הגדול ביותר"
+  },
+  "common": {
+    "loading": "טוען...",
+    "error": "שגיאה בטעינת הנתונים",
+    "retry": "נסה שוב",
+    "noData": "אין נתונים להצגה",
+    "language": "שפה",
+    "hebrew": "עברית",
+    "english": "English"
+  },
+  "units": {
+    "percent": "%",
+    "nis": "₪",
+    "thousands": "אלפים"
+  }
+}

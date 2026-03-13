@@ -1,0 +1,123 @@
+{
+  "regions": [
+    {
+      "id": "tel-aviv",
+      "nameHe": "תל אביב",
+      "nameEn": "Tel Aviv",
+      "code": "51",
+      "coordinates": { "lat": 32.0853, "lng": 34.7818 }
+    },
+    {
+      "id": "jerusalem",
+      "nameHe": "ירושלים",
+      "nameEn": "Jerusalem",
+      "code": "11",
+      "coordinates": { "lat": 31.7683, "lng": 35.2137 }
+    },
+    {
+      "id": "haifa",
+      "nameHe": "חיפה",
+      "nameEn": "Haifa",
+      "code": "31",
+      "coordinates": { "lat": 32.7940, "lng": 34.9896 }
+    },
+    {
+      "id": "central",
+      "nameHe": "מרכז",
+      "nameEn": "Central",
+      "code": "41",
+      "coordinates": { "lat": 32.0167, "lng": 34.7500 }
+    },
+    {
+      "id": "south",
+      "nameHe": "דרום",
+      "nameEn": "South",
+      "code": "62",
+      "coordinates": { "lat": 31.2530, "lng": 34.7915 }
+    },
+    {
+      "id": "north",
+      "nameHe": "צפון",
+      "nameEn": "North",
+      "code": "24",
+      "coordinates": { "lat": 32.8066, "lng": 35.1700 }
+    },
+    {
+      "id": "judea-samaria",
+      "nameHe": "יהודה ושומרון",
+      "nameEn": "Judea & Samaria",
+      "code": "71",
+      "coordinates": { "lat": 32.0500, "lng": 35.2500 }
+    }
+  ],
+  "stats": [
+    {
+      "regionId": "tel-aviv",
+      "unemployment": 3.2,
+      "unemploymentChange": -0.3,
+      "jobPostings": 45200,
+      "jobPostingsChange": 6.2,
+      "population": 1460000,
+      "participationRate": 65.8
+    },
+    {
+      "regionId": "jerusalem",
+      "unemployment": 4.5,
+      "unemploymentChange": -0.1,
+      "jobPostings": 18500,
+      "jobPostingsChange": 3.1,
+      "population": 980000,
+      "participationRate": 55.2
+    },
+    {
+      "regionId": "haifa",
+      "unemployment": 3.9,
+      "unemploymentChange": -0.2,
+      "jobPostings": 22800,
+      "jobPostingsChange": 4.5,
+      "population": 560000,
+      "participationRate": 62.1
+    },
+    {
+      "regionId": "central",
+      "unemployment": 3.4,
+      "unemploymentChange": -0.2,
+      "jobPostings": 32100,
+      "jobPostingsChange": 5.8,
+      "population": 2180000,
+      "participationRate": 64.5
+    },
+    {
+      "regionId": "south",
+      "unemployment": 5.1,
+      "unemploymentChange": -0.3,
+      "jobPostings": 12400,
+      "jobPostingsChange": 4.2,
+      "population": 1290000,
+      "participationRate": 58.3
+    },
+    {
+      "regionId": "north",
+      "unemployment": 4.8,
+      "unemploymentChange": -0.2,
+      "jobPostings": 8900,
+      "jobPostingsChange": 3.8,
+      "population": 1450000,
+      "participationRate": 57.6
+    },
+    {
+      "regionId": "judea-samaria",
+      "unemployment": 3.6,
+      "unemploymentChange": -0.1,
+      "jobPostings": 2600,
+      "jobPostingsChange": 2.9,
+      "population": 490000,
+      "participationRate": 60.2
+    }
+  ],
+  "nationalAverage": {
+    "unemployment": 3.8,
+    "jobPostings": 142500,
+    "participationRate": 61.2
+  }
+}

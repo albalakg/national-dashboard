@@ -1,0 +1,60 @@
+---
+description: Pentagon-style high-tech UI design system for the Employment Dashboard
+globs: "**/*.{vue,tsx,css,scss}"
+alwaysApply: false
+---
+
+# Pentagon Design System
+
+## Visual Language
+
+- **Pentagon geometry**: Use pentagon shapes for navigation, angular containers, beveled edges
+- **Angles**: 72° and 108° (pentagon internal angles) for accents
+- **Grid**: 5-segment layouts reflecting the pentagon concept
+
+## High-Tech Aesthetic
+
+- **Glassmorphism**: Subtle blur with `backdrop-filter: blur(10px)`, transparency
+- **Glow effects**: Neon highlights on interactive elements (`box-shadow` with accent colors)
+- **Gradients**: Linear gradients for depth
+- **Micro-animations**: Smooth 200-300ms transitions, subtle pulses on data updates
+
+## Color System
+
+**Dark Mode:**
+```css
+--bg-primary: #0a0e1a;
+--bg-secondary: #1a1f2e;
+--accent-primary: #00d4ff;    /* Electric cyan */
+--accent-secondary: #7c3aed;  /* Vibrant purple */
+```
+
+**Light Mode:**
+```css
+--bg-primary: #ffffff;
+--bg-secondary: #f8fafc;
+--accent-primary: #0066cc;    /* Deep blue */
+--accent-secondary: #6d28d9;  /* Rich purple */
+```
+
+## Typography (Accessibility-First)
+
+- **Body**: Minimum 16px, line-height 1.5-1.75
+- **Captions**: Minimum 14px
+- **Fonts**: Inter (Latin), Rubik (Hebrew)
+- **Contrast**: WCAG AAA (7:1) for body text
+
+## Component Patterns
+
+- Pentagon navigation hub with 5 clickable segments
+- KPI cards with angular borders and gradient accents
+- Chart containers with tech-frame styling (subtle borders, glow)
+- Inputs with glowing focus states (`box-shadow: 0 0 0 3px var(--accent-primary)`)
+- Buttons with gradient backgrounds and scale transforms on hover
+
+## RTL & Accessibility
+
+- All layouts must work in RTL (Hebrew)
+- Visible focus indicators in both themes
+- `prefers-reduced-motion` alternatives for animations
+- Keyboard navigation for all interactive elements

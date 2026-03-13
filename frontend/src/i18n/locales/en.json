@@ -1,0 +1,97 @@
+{
+  "app": {
+    "title": "Employment Dashboard",
+    "subtitle": "Israeli Labor Market Data"
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "regional": "Regional View",
+    "industry": "Industries",
+    "jobs": "Jobs",
+    "skills": "Skills",
+    "forecasts": "Forecasts",
+    "chat": "AI Chat"
+  },
+  "dashboard": {
+    "title": "National Overview",
+    "unemployment": "Unemployment Rate",
+    "jobPostings": "Open Positions",
+    "participation": "Participation Rate",
+    "avgWage": "Average Wage",
+    "trend": "Trend",
+    "last12Months": "Last 12 months",
+    "unemploymentTrend": "Unemployment Trend"
+  },
+  "regional": {
+    "title": "Regional View",
+    "selectRegion": "Select Region",
+    "allRegions": "All Regions",
+    "region": "Region",
+    "unemployment": "Unemployment",
+    "jobs": "Jobs",
+    "population": "Population",
+    "comparison": "Regional Comparison"
+  },
+  "industry": {
+    "title": "Industries",
+    "search": "Search industry...",
+    "industry": "Industry",
+    "employees": "Employees",
+    "share": "Share",
+    "growth": "Growth",
+    "breakdown": "Breakdown by Industry"
+  },
+  "jobs": {
+    "title": "Job Postings",
+    "hotJobs": "Hot Jobs",
+    "filters": "Filters",
+    "search": "Search",
+    "searchPlaceholder": "Search jobs, companies, skills...",
+    "workType": "Work Type",
+    "allTypes": "All Types",
+    "allIndustries": "All Industries",
+    "remote": "Remote",
+    "hybrid": "Hybrid",
+    "onsite": "On-site",
+    "salary": "Salary",
+    "posted": "Posted",
+    "viewJob": "View Job",
+    "positions": "positions",
+    "availableJobs": "available jobs",
+    "noJobs": "No jobs found matching your criteria",
+    "today": "Today",
+    "yesterday": "Yesterday",
+    "daysAgo": "days ago",
+    "previous": "Previous",
+    "next": "Next",
+    "clear": "Clear"
+  },
+  "skills": {
+    "title": "Skills Board",
+    "demand": "Demand",
+    "supply": "Supply",
+    "trend": "Trend",
+    "gap": "Gap",
+    "supplyVsDemand": "Supply vs Demand Gap",
+    "demandByCategory": "Demand by Category",
+    "topGrowing": "Top Growing Skills",
+    "trackedSkills": "tracked skills",
+    "topCategory": "Top Category",
+    "fastestGrowing": "Fastest Growing",
+    "largestGap": "Largest Gap"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Error loading data",
+    "retry": "Retry",
+    "noData": "No data available",
+    "language": "Language",
+    "hebrew": "עברית",
+    "english": "English"
+  },
+  "units": {
+    "percent": "%",
+    "nis": "₪",
+    "thousands": "K"
+  }
+}

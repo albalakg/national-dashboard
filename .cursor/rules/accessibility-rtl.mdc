@@ -1,0 +1,89 @@
+---
+description: WCAG 2.1 accessibility and Hebrew RTL requirements
+globs: "frontend/**/*.{vue,ts,css}"
+alwaysApply: false
+---
+
+# Accessibility & RTL Guidelines
+
+## WCAG 2.1 AA Requirements
+
+### Color Contrast
+
+- Body text: 4.5:1 minimum (aim for 7:1 AAA)
+- Large text (18px+): 3:1 minimum
+- Interactive elements: 3:1 against background
+
+### Focus Indicators
+
+Always visible focus states:
+
+```css
+:focus-visible {
+  outline: 2px solid var(--accent-primary);
+  outline-offset: 2px;
+}
+```
+
+### Keyboard Navigation
+
+- All interactive elements must be keyboard accessible
+- Logical tab order (use `tabindex` sparingly)
+- Skip links for main content
+
+### Screen Readers
+
+- Use semantic HTML (`<nav>`, `<main>`, `<article>`)
+- ARIA labels for icon-only buttons: `aria-label="סגור"`
+- Live regions for dynamic content: `aria-live="polite"`
+
+## RTL Support (Hebrew)
+
+### Document Direction
+
+```html
+<html lang="he" dir="rtl">
+```
+
+### TailwindCSS RTL Classes
+
+```vue
+<!-- Use logical properties -->
+<div class="ps-4 pe-2">  <!-- padding-start, padding-end -->
+
+<!-- Or directional variants -->
+<div class="rtl:mr-4 ltr:ml-4">
+```
+
+### Bidirectional Text
+
+For mixed Hebrew/English:
+
+```css
+.mixed-content {
+  unicode-bidi: plaintext;
+}
+```
+
+### Icons & Arrows
+
+Flip directional icons in RTL:
+
+```css
+[dir="rtl"] .icon-arrow {
+  transform: scaleX(-1);
+}
+```
+
+## Motion Preferences
+
+Respect reduced motion:
+
+```css
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+```
